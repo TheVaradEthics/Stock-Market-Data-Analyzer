@@ -1,0 +1,138 @@
+# =========================
+
+# GENERAL
+
+# =========================
+
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+# =========================
+
+# PYTHON (BACKEND)
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# Python build files
+
+build/
+dist/
+*.egg-info/
+
+# SQLite DB (ignore runtime DB)
+
+*.db
+*.sqlite3
+
+# Cache & coverage
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# =========================
+
+# FASTAPI / UVICORN
+
+# =========================
+
+*.log
+uvicorn.log
+
+# =========================
+
+# NODE / NEXT.JS (FRONTEND)
+
+# =========================
+
+node_modules/
+.next/
+out/
+dist/
+
+# Logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+
+# TAILWIND / POSTCSS
+
+# =========================
+
+.postcss-cache/
+
+# =========================
+
+# IDE / EDITOR
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# OS FILES
+
+# =========================
+
+ehthumbs.db
+Icon?
+
+# =========================
+
+# DOCKER
+
+# =========================
+
+*.dockerignore
+
+# =========================
+
+# OPTIONAL (IF USING DATA FILES)
+
+# =========================
+
+data/
+models/
+*.csv
+*.pkl
+
+# =========================
+
+# KEEP THESE FILES
+
+# =========================
+
+!README.md
+!requirements.txt
+!package.json
